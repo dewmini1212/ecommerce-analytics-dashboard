@@ -1,5 +1,10 @@
 # E-Commerce Sales & Customer Analytics Dashboard
 
+## 🔗 Live Demo
+https://ecommerce-analytics-dashboard-dewmini1.vercel.app
+
+Note: the first load may take a few seconds while the backend wakes up.
+
 A full-stack analytics platform and UI/UX portfolio piece built to analyze transaction data, track sales performance over time, evaluate top product categories, and execute RFM (Recency, Frequency, Monetary) customer segmentation.
 
 ![Dashboard Preview](https://img.shields.io/badge/Stack-FastAPI%20%7C%20Pandas%20%7C%20React%20%7C%20TailwindCSS%20%7C%20Recharts-6366F1)
